@@ -4,7 +4,7 @@
 
 ## Starting point
 
-Use John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/`watrous/TQI/TQI.pdf), the author's 2018 draft. Read §§2.1.2 and 2.3.1 on states and measurement effects, then §3.1.1 on distinguishing two quantum states. Apply the measurement rule to a qubit initially in the plus eigenstate of X. When its off-diagonal entry is multiplied by exp(−γt−iφ), the X and Y sign means become the cosine and sine of φ times the same decaying factor. The [scan](../science/scan.md) specifies what physical quantity φ should encode.
+Use John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), the author's 2018 draft. Read §§2.1.2 and 2.3.1 on states and measurement effects, then §3.1.1 on distinguishing two quantum states. Apply the measurement rule to a qubit initially in the plus eigenstate of X. When its off-diagonal entry is multiplied by exp(−γt−iφ), the X and Y sign means become the cosine and sine of φ times the same decaying factor. The [scan](../science/scan.md) specifies what physical quantity φ should encode.
 
 For the converse, two nearly indistinguishable experiments place a lower bound on the error of estimating any number that differs substantially between their inputs. Watrous's two-state result explains this step for quantum measurements. When a classical transcript is available the corresponding distance reduces to total variation.
 

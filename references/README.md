@@ -16,6 +16,6 @@ The [noise-rate sensing problem](https://github.com/GoGoKo699/Noise-Rate-Activat
 
 ## Educational source
 
-John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/`watrous/TQI/), Cambridge University Press, 2018. The [study guide](../learning/README.md) connects the author's treatment of qubit measurements and discrimination to the scalar phase experiment and the adaptive lower bound.
+John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge University Press, 2018. The [study guide](../learning/README.md) connects the author's treatment of qubit measurements and discrimination to the scalar phase experiment and the adaptive lower bound.
 
 The comparison covers these specific settings. It makes no exhaustive claim of priority.
