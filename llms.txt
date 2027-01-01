@@ -1,0 +1,13 @@
+# How close can a distant quantum sensor see?
+
+[Overview](README.md) gives the precision exponent for a single field value below a scan line. The height ratio acts on the scalar sensing error.
+
+- [Model and theorem](science/README.md) defines the periodic harmonic extension, hard exposure budget and admissible adaptive visits.
+- [Signed spatial inverse](science/scan.md) proves the quadrature, alias bound, physical dwell schedule and cutoff choice.
+- [Ramsey readout](science/ramsey.md) gives a global estimate under known Markov dephasing.
+- [Hidden harmonic](science/converse.md) bounds adaptive strategies by hybrid comparison and Gaussian phase simulation.
+- [Learning guide](learning/README.md) and [30 milestones](learning/milestones.md) work from individual qubit signals to minimax risk.
+- [Prior work](references/README.md) and [bibliography](references/references.bib) compare different sensing tasks.
+- [Verification](verification/README.md) explains the [finite checks](verification/check.py).
+
+Exposure is summed over all probes. Position is chosen classically. Control and travel are free and the positive target height is fixed strictly below the scan height.
